@@ -1,0 +1,33 @@
+img = imread('images/1.png');
+if size(img,3)==3
+    img=rgb2gray(img);
+end
+figure(1);
+mesh(img);
+title("\bf 原图像像素值分布");
+xlabel("\bf 图片横向");
+ylabel("\bf 图片纵向");
+zlabel("\bf 像素灰度值");
+cb2=colorbar('eastoutside');
+set(get(cb2,'title'),'string','灰度颜色栏','FontSize',8);
+saveas(gcf,'./colorplot/origin_1.png');
+img_1 = imread('results/A/1.png');
+figure(2);
+mesh(img_1);
+title("\bf 背景像素值分布");
+xlabel("\bf 图片横向");
+ylabel("\bf 图片纵向");
+zlabel("\bf 像素灰度值");
+cb2=colorbar('eastoutside');
+set(get(cb2,'title'),'string','灰度颜色栏','FontSize',8);
+saveas(gcf,'./colorplot/origin_2.png');
+img_2 = imread('results/E/1.png');
+figure(3);
+mesh(img_2);
+title("\bf 目标像素值分布");
+xlabel("\bf 图片横向");
+ylabel("\bf 图片纵向");
+zlabel("\bf 像素灰度值");
+cb2=colorbar('eastoutside');
+set(get(cb2,'title'),'string','灰度颜色栏','FontSize',8);
+saveas(gcf,'./colorplot/origin_3.png');

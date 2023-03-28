@@ -1,0 +1,15 @@
+for 6.png
+patch=10 step=10------1 target
+
+for 7.png 
+patch=10 step=10------10 targets
+	   step=5 ------8 targets
+patch=20 step=10------2 targets
+	   step=5 ------1 target
+patch>=30 ------1 target
+
+for 8.png
+patch=10 step=10------2 targets
+         step=5 ------3 targets
+patch=20 step=10------1 target
+	   step=5 ------2 targets
