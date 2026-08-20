@@ -4,9 +4,9 @@ CJA demo
 ![avatar](./doc/result.png)
 ## Introduction
 This source code  is for small target detection based on Infrared patch-image model in a single image.
-If you use this code in your publications, please cite:  
+If you use this code in your publications, please cite
 
-If you use the test images in your publications, in additoin to above reference, please cite the following reference, too:
+If you use the test images in your publications, in additoin to above reference, please cite the following reference, too
 
 This code is just the core implementation. For real applicaton, we highly suggest to contain effective preprocessing and postprocessing steps for better performance.
 Additionally, a good parameter setting for the code discussed in our paper is also suggested to be carefully considered.
