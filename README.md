@@ -4,7 +4,7 @@ CJA demo
 ![avatar](./doc/result.png)
 ## Introduction
 This source code  is for small target detection based on Infrared patch-image model in a single image.（https://github.com/gaocq/IPI-for-small-target-detection）
-If you use this code in your publications, please cite
+If you use this code in your publications, please cite https://ieeexplore.ieee.org/document/10451560/
 
 If you use the test images in your publications, in additoin to above reference, please cite the following reference, too
 
