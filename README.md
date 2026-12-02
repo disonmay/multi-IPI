@@ -3,7 +3,7 @@ CJA demo
 # MIPI-for-small-target-detection
 ![avatar](./doc/result.png)
 ## Introduction
-This source code  is for small target detection based on Infrared patch-image model in a single image.
+This source code  is for small target detection based on Infrared patch-image model in a single image.（### https://github.com/gaocq/IPI-for-small-target-detection ###）
 If you use this code in your publications, please cite
 
 If you use the test images in your publications, in additoin to above reference, please cite the following reference, too
@@ -25,3 +25,5 @@ Copyright: Nankai University, College of Artifical Intelligence
 This code is only freely available for non-commercial research use.
 
 If you find some help for you, star is a good reward ^_^. 
+
+More than important, thanks for gaocq for this project!
